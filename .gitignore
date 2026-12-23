@@ -1,0 +1,5 @@
+build-manual/
+libs/*.jar
+libs/*.aar
+*.apk
+*.keystore
